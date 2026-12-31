@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>PharmaLab – 3D Drug–Receptor Simulator</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head><body>
+<div id="scene"></div><div id="labels"></div>
+<header><b>PharmaLab</b><nav id="nav"></nav></header>
+<aside id="panel"><h2 id="title"></h2><div id="info"></div><div id="extra"></div></aside>
+<footer id="controls"></footer>
+<div id="error" hidden></div>
+<script>
+function fail(m){const e=document.getElementById('error');e.hidden=false;e.textContent=m}
+setTimeout(()=>{if(!window.appReady&&document.getElementById('error').hidden)fail('The simulator did not load. Check your internet connection (CDN files), run it with Live Server, then reload.')},8000)
+</script>
+<script type="module" src="app.js"></script></body></html>
